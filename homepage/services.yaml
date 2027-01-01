@@ -1,0 +1,66 @@
+# Replace "your-tailnet" with the name of your tailnet, and "your-host" with your machine.
+# More bookmarks and need to find the exact icon name:
+# For Brands: Search simpleicons.org. If you find an icon named "Tailscale", you just write icon: si-tailscale.
+# For Generic Shapes: Search pictogrammers.com/library/mdi/. If you find a shape named "server-network", you write icon: mdi-server-network.
+
+# For showStats to work, the podman socket must be activated and mounted into the container. 
+# Further config is also needed. 
+
+- Productivity:
+    - Silverbullet:
+        icon: mdi-notebook-edit
+        href: https://silverbullet.your-tailnet.ts.net
+        description: Personal knowledge base & notes
+        siteMonitor: https://silverbullet.your-tailnet.ts.net
+        # showStats: true
+    # We don't directly access the anki sync server
+    - Anki Sync:
+        icon: si-anki
+        href: https://anki.your-tailnet.ts.net
+        description: Anki collection sync server
+        siteMonitor: https://anki.your-tailnet.ts.net
+        # showStats: true
+    - Stirling PDF:
+        icon: mdi-file-pdf-box
+        href: https://stirling.your-tailnet.ts.net
+        description: PDF toolbox — merge, split, OCR, convert
+        siteMonitor: https://stirling.your-tailnet.ts.net
+        # showStats: true
+    - Actual Budget:
+        icon: si-actualbudget
+        href: https://budget.your-tailnet.ts.net
+        description: Personal finance & budgeting
+        siteMonitor: https://budget.your-tailnet.ts.net
+        # showStats: true
+    # The concept-wiki mod for Claude Code runs on the machines themselves, not in a
+    # container. Tailscale on the host serves port 8747, from 127.0.0.1:4747.
+    - Concepts:
+        icon: mdi-graph-outline
+        href: https://your-host.your-tailnet.ts.net:8747
+        description: Concept graphs of my projects
+
+- Infrastructure:
+    - Forgejo:
+        icon: si-forgejo
+        href: https://forgejo.your-tailnet.ts.net
+        description: Self-hosted Git forge
+        siteMonitor: https://forgejo.your-tailnet.ts.net
+        # showStats: true
+    - Vaultwarden:
+        icon: si-bitwarden
+        href: https://vaultwarden.your-tailnet.ts.net
+        description: Password & secrets vault
+        siteMonitor: https://vaultwarden.your-tailnet.ts.net
+        # showStats: true
+    - Syncthing:
+        icon: si-syncthing
+        href: https://syncthing.your-tailnet.ts.net
+        description: Continuous file synchronization
+        siteMonitor: https://syncthing.your-tailnet.ts.net
+        # showStats: true
+    # Cockpit runs on the host, not in a container. The host's Tailscale serves it
+    # on port 8443; Cockpit itself listens on 127.0.0.1:9090 only.
+    - Cockpit:
+        icon: mdi-server-network
+        href: https://your-host.your-tailnet.ts.net:8443
+        description: Host web console for services, storage and containers
